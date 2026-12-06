@@ -1,0 +1,10 @@
+# Build output
+bin/
+obj/
+build/
+*.user
+*.suo
+.vs/
+
+# Release packages are attached to GitHub Releases, not committed
+*.zip
